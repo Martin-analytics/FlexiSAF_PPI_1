@@ -55,7 +55,7 @@ class Profile:
     def valid_age(self, data):
         if data.isdigit():
             num_data = int(data)
-            if 1 <= num_data <= 120:
+            if 10 <= num_data <= 120:
                 return num_data
         print("Invalid age!")
         return None
